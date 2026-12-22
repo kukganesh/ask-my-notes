@@ -1,4 +1,4 @@
-from pathlib import Path
+'''from pathlib import Path
 from loader import load_chunks
 from retrieve import top_chunks
 from llm import ask_llm
@@ -26,4 +26,12 @@ QUESTION: {question}
 EXPECTATIONS : {expectation}
 """
 
-print(ask_llm(prompt))
+print(ask_llm(prompt))'''
+
+from rag import answer_question
+
+question = input("Question: ")
+expectation = input("What do u want the response to include: ")
+result = answer_question(question, expectation)
+print(result["answer"])
+print("Sources:", ", ".join(result["sources"]))

@@ -1,7 +1,7 @@
 import requests
 import sys
 
-MODEL = "llama3.1:8b"
+MODEL = "qwen3.5:4b"
 URL = "http://localhost:11434/api/generate"
 
 def ask_llm(prompt):

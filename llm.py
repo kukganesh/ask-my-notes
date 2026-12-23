@@ -1,5 +1,4 @@
 import requests
-import sys
 
 MODEL = "qwen3.5:4b"
 URL = "http://localhost:11434/api/generate"

@@ -107,7 +107,7 @@ Example response (shortened):
 - [x] Chunk notes by section and keep the source file
 - [x] Keyword retrieval with a title bonus and a day bonus
 - [x] `POST /ask` endpoint
-- [ ] API polish: lowercase keys, sources as a list, input validation
+- [x] API polish: lowercase keys, sources as a list, input validation
 - [ ] Tests
 - [ ] Dockerfile
 - [ ] Per-user notes: register and login (JWT), notes and chunks stored in PostgreSQL, `/ask` only searches the logged-in user's notes

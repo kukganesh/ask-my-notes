@@ -110,6 +110,6 @@ Example response (shortened):
 - [ ] API polish: lowercase keys, sources as a list, input validation
 - [ ] Tests
 - [ ] Dockerfile
+- [ ] Per-user notes: register and login (JWT), notes and chunks stored in PostgreSQL, `/ask` only searches the logged-in user's notes
 - [ ] Hosted demo with a free hosted model (the app picks the model provider from an environment variable)
 - [ ] Embeddings for retrieval by meaning
-- [ ] Per-user notes with login

@@ -1,6 +1,6 @@
 # Ask My Notes
 
-Ask questions about my own daily notes and get an answer written from the notes, with the source files listed. It is a small retrieval-augmented generation (RAG) app: it finds the note sections that match the question, gives only those to a local language model (Llama 3.1 8B through Ollama), and returns the answer. No API key and no cloud service.
+Ask questions about my own daily notes and get an answer written from the notes, with the source files listed. It is a small retrieval-augmented generation (RAG) app: it finds the note sections that match the question, gives only those to a local language model (Llama 3.1 8B or qwen3.5:4b through Ollama), and returns the answer. No API key and no cloud service.
 
 **Status:** works locally from the command line and as a FastAPI endpoint. Docker, tests and a hosted demo are next (see the roadmap).
 
@@ -41,7 +41,7 @@ Retrieval details:
 You need Python 3, [Ollama](https://ollama.com) and the model:
 
 ```
-ollama pull llama3.1:8b
+ollama pull llama3.1:8b or qwen3.5:4b (if u want to use llama 3.1 8B you have to change the model in llm.py)
 ```
 
 Set up and install (Windows PowerShell):
